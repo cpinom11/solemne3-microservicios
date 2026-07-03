@@ -1,0 +1,9 @@
+.metadata/
+**/target/
+**/logs/
+*.log
+
+# Eclipse / STS
+**/.settings/
+**/.classpath
+**/.project
